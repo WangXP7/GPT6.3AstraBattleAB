@@ -1,0 +1,16 @@
+{
+  "start": "2026-12-18T12:08:22.311024",
+  "elapsed": 228.57144770000014,
+  "exit": 0,
+  "usage": {
+    "input_tokens": 19579,
+    "cached_input_tokens": 10496,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 12637,
+    "reasoning_output_tokens": 4108
+  },
+  "model": "gpt-6.3-astra",
+  "provider": "openai",
+  "effort": "ultra",
+  "estimated_usd": 0.5823424
+}
